@@ -1,0 +1,513 @@
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: #090b12;
+    color: #f4f6fb;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(9, 11, 18, 0.96);
+    border-bottom: 1px solid #252838;
+}
+
+.navbar {
+    width: 82%;
+    max-width: 1200px;
+    margin: auto;
+    height: 75px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #9b8cff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #a5adbf;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #9b8cff;
+}
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    color: white;
+    border: 1px solid #333;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    width: 82%;
+    max-width: 1200px;
+    min-height: 85vh;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content h4 {
+    color: #69c5ff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.hero-content h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(42px, 6vw, 75px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    background: linear-gradient(90deg, #a18cff, #69c5ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-content h2 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #a5adbf;
+    font-size: 17px;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 13px 23px;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.primary-btn {
+    background: linear-gradient(100deg, #a18cff, #69c5ff);
+    color: #090b12;
+}
+
+.secondary-btn {
+    border: 1px solid #333;
+    color: white;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+    transform: translateY(-4px);
+}
+
+
+/* =========================
+   PROFILE IMAGE
+========================= */
+
+.profile-container {
+    width: 350px;
+    height: 440px;
+    flex-shrink: 0;
+
+    position: relative;
+    padding: 9px;
+
+    border-radius: 28px;
+
+    background: linear-gradient(140deg, #a18cff, #69c5ff);
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 25%;
+
+    border-radius: 22px;
+    display: block;
+}
+
+.floating-text {
+    position: absolute;
+    bottom: 20px;
+    left: -40px;
+
+    padding: 13px 20px;
+
+    background: #171d2c;
+    border: 1px solid #333;
+    border-radius: 10px;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   COMMON SECTIONS
+========================= */
+
+.section {
+    width: 82%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 100px 0;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading h4 {
+    color: #69c5ff;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    font-family: 'Manrope', sans-serif;
+}
+
+.section-heading h2 span,
+.contact-box h2 span {
+    color: #a18cff;
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.about-content>p {
+    color: #a5adbf;
+}
+
+.about-details {
+    display: grid;
+    gap: 15px;
+}
+
+.detail-card {
+    background: #111522;
+    border: 1px solid #252838;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.detail-card p {
+    color: #a5adbf;
+}
+
+
+/* =========================
+   SKILLS SECTION
+========================= */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background: #111522;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #252838;
+    transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: #9b8cff;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.tags span {
+    background: #1d2435;
+    color: #dce2f0;
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background: #111522;
+    border: 1px solid #252838;
+    padding: 30px;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: #9b8cff;
+}
+
+.project-card h3 {
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.project-card p {
+    color: #a5adbf;
+}
+
+
+/* =========================
+   EXPERIENCE SECTION
+========================= */
+
+.experience-card {
+    background: #111522;
+    border: 1px solid #252838;
+    padding: 35px;
+    border-radius: 16px;
+}
+
+.experience-card h3 {
+    font-size: 25px;
+}
+
+.experience-card h4 {
+    color: #69c5ff;
+    margin-top: 8px;
+}
+
+.experience-card p {
+    color: #a5adbf;
+    margin-top: 15px;
+}
+
+.experience-card .date {
+    color: #a18cff;
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-box {
+    padding: 50px;
+    border-radius: 20px;
+
+    background: linear-gradient(120deg,
+            #17172c,
+            #101c2c);
+
+    border: 1px solid #34314f;
+}
+
+.contact-box h4 {
+    color: #69c5ff;
+    letter-spacing: 3px;
+}
+
+.contact-box h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.contact-box p {
+    color: #a5adbf;
+    margin-bottom: 25px;
+}
+
+.email {
+    margin-top: 25px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #252838;
+    color: #a5adbf;
+}
+
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 850px) {
+
+    .navbar,
+    .hero,
+    .section {
+        width: 90%;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 70px 0;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .profile-container {
+        width: 280px;
+        height: 350px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background: #111522;
+        flex-direction: column;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 550px) {
+
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .contact-box {
+        padding: 25px;
+    }
+
+    .contact-box h2 {
+        font-size: 28px;
+    }
+
+    .profile-container {
+        width: 250px;
+        height: 320px;
+    }
+
+    .floating-text {
+        left: -15px;
+        font-size: 12px;
+    }
+
+    .hero-content h2 {
+        font-size: 22px;
+    }
+
+}
